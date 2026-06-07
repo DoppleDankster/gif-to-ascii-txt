@@ -1,0 +1,10 @@
+[project]
+name = "gif-to-acii-frame"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fire>=0.7.1",
+    "pillow>=12.2.0",
+]
